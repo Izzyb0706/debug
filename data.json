@@ -1,0 +1,28 @@
+[
+  {
+    "prices": [20.0, 50.55, 33.33, 45.0],
+    "procure": [10.0, 30.2, 12.78, 70.0],
+    "names": ["Burger", "Meatloaf", "mac-n-cheese", "baked potato"]
+  },
+  {
+    "name": "Tony",
+    "quantity": [0, 0, 4, 10],
+    "shipping": 0
+  },
+  {
+    "name": "Mathew",
+    "quantity": [0, 3, 4, 1],
+    "shipping": 10.0
+  },
+  {
+    "name": "Mike",
+    "quantity": [2, 6, 4, 10],
+    "shipping": 5
+  },
+  {
+    "name": "klins",
+    "quantity": [4, 0, 1, 3],
+    "shipping": 7.75
+
+  }
+]
